@@ -1,6 +1,5 @@
 def volume(x,y,z):
-    if volume == "multi":
-        return x * y * z
+    return x * y * z
 
 
 def main():
@@ -10,8 +9,6 @@ def main():
     out = volume(x,y,z)
     print("The volume of your figure is", x * y * z)
 
-    
-    
 
 if __name__ == "__main__":
     main()
